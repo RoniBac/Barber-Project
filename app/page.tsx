@@ -13,11 +13,11 @@ export default function Home() {
                 textAlign: 'center',
                 zIndex: 1000
             }}>
-        <Image src="/images/Logo.jpg" alt="Logo" width={150} height={150} />
+        <Image src="/images/logo.jpg" alt="Logo" width={150} height={150} />
       </header>
 
       <section>
-        <Image src="/images/demo-local.jpg" alt="Local"
+        <Image src="/images/demo-local.JPG" alt="Local"
           width={1200} // más ancho para que se vea grande
           height={500} // alto grande
           style={{ width: '100%', height: 'auto' }} />
